@@ -124,5 +124,8 @@
       }
     }
   },
-  "defaultProject": "github-repo-angular"
+  "defaultProject": "github-repo-angular",
+  "cli": {
+    "analytics": "d442c709-3cb1-4788-b7d9-87650d48f283"
+  }
 }

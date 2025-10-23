@@ -1,0 +1,46 @@
+.App {
+  max-width: 800px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+.input {
+  margin-bottom: 20px;
+}
+
+input[type='text'] {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+section {
+  border-top: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+header {
+  font-weight: bold;
+  display: flex;
+  background: #f4f4f4;
+  padding: 8px 0;
+}
+
+div.col {
+  flex: 1;
+  padding: 4px 8px;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
